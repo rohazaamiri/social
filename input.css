@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.hide {
+    visibility: hidden;
+}
+.rotate{
+    transform: rotate(180deg);
+    transition:all 0.3 ease ;
+}
